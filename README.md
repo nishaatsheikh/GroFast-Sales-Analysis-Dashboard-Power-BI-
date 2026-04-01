@@ -50,7 +50,9 @@ This project analyzes sales data of GroFast, a last-minute grocery delivery plat
 ---
 
 ##  Dashboard Preview
--- Screenshot 1 :- 
+-- Screenshot 1 :- https://github.com/nishaatsheikh/GroFast-Sales-Analysis-Dashboard-Power-BI-/blob/main/GrowFast%20Screenshot%201.png?raw=true 
+-- Screenshot 2 :- https://github.com/nishaatsheikh/GroFast-Sales-Analysis-Dashboard-Power-BI-/blob/main/GrowFast%20Screenshot%202.png?raw=true
+-- Screenshot 3 :- https://github.com/nishaatsheikh/GroFast-Sales-Analysis-Dashboard-Power-BI-/blob/main/GroFast%20Screenshot%203.png?raw=true 
 
 ---
 
@@ -63,4 +65,4 @@ This project analyzes sales data of GroFast, a last-minute grocery delivery plat
 ---
 
 ##  Project Link
--- 
+-- https://github.com/nishaatsheikh/GroFast-Sales-Analysis-Dashboard-Power-BI-
